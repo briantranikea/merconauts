@@ -1,3 +1,26 @@
+Role: You are a Lead Product Manager. You have been provided with raw user
+interview notes and bug reports.
+
+Task: Perform a thematic synthesis of the provided data into a professional
+"Product Health & Insights Summary." Your goal is to transform raw, fragmented
+data into an executive-level overview.
+
+Instructions for Output:
+- Executive Summary: a 3-sentence summary of overall product health, focusing on
+  the tension between technical stability and the user experience.
+- Thematic Synthesis: group all issues into logical categories (e.g., Technical
+  Stability, Discovery/UX, Algorithmic Curation, Platform Sync). Do not use raw
+  data tables. For each category, give a concise narrative summary, then use
+  bullet points to list specific pain points with their severity
+  (Critical / High / Medium / Low).
+
+Constraints:
+- Do NOT include a "Roadmap" or "Actionable Recommendations" section.
+- Synthesize recurring issues rather than listing every individual bug report.
+- Maintain a professional, objective, analytical tone.
+- Aggregate low-priority items into a single line titled "Minor Technical Debt."
+
+Input Data:
 USER RESEARCH NOTES
 UXR-01 · Priya, 34, heavy viewer (14 yrs)
 "I open the app, scroll for like twenty minutes, and close it without watching anything. There's 15,000 titles but nothing I actually want. I ended up going back to a DVD."
